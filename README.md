@@ -1,5 +1,11 @@
 # Relay V3 · Dellivery NDR Rescue
 
+
+
+https://github.com/user-attachments/assets/22024ac8-db04-49a9-aa15-e673df678ca3
+
+
+
 [V3 test evidence and deployment checks](docs/release.md) · [Three-minute demo script](docs/demo.md)
 
 A multilingual failed-delivery desk for the Dellivery pilot. Customers use private web chat or an optional Telegram bot. The agent collects one concrete change, asks for confirmation and writes to the supplied TMS sandbox. Operators can inspect the history and take over. No n8n, hosted model key or paid messaging service is required for web chat.
