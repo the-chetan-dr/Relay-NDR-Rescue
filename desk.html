@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#241e34" />
+    <title>Relay · Recovery workspace</title>
+    <link rel="stylesheet" href="/assets/desk.css" />
+    <script defer src="/assets/icons.js"></script>
+    <script defer src="/assets/desk.js"></script>
+  </head>
+  <body>
+    <template id="logo"
+      ><svg
+        width="36"
+        height="36"
+        viewBox="0 0 40 40"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="5.5"
+        stroke-linecap="round"
+      >
+        <path d="M6 31V16a10 10 0 1 1 17 7l-4 4" />
+        <path d="M14 16v2c0 8 7 15 16 15h4" /></svg
+      ><strong>Relay</strong></template
+    >
+    <div id="shell" hidden>
+      <aside>
+        <div class="logo"></div>
+        <div class="eyebrow">Workspace</div>
+        <nav id="nav"></nav>
+        <div class="spacer"></div>
+        <div id="health"></div>
+        <button id="theme"></button><button id="out"></button>
+        <div class="profile">
+          <div class="avatar">OP</div>
+          <div>Operations<small>Desk operator</small></div>
+        </div>
+      </aside>
+      <main>
+        <header>
+          <button id="mobile" aria-label="Navigation"></button>
+          <div class="crumb">
+            <b>Dellivery</b> <span>/</span> <span id="current"></span>
+          </div>
+          <div class="spacer"></div>
+          <div id="live"></div>
+          <select id="mode" aria-label="Data source">
+            <option>Sandbox</option>
+            <option>Demo</option>
+          </select>
+        </header>
+        <div class="wrap">
+          <div class="heading">
+            <div>
+              <h1 id="title"></h1>
+              <p id="subtitle"></p>
+            </div>
+            <div class="flex">
+              <button id="demo">Load demo</button
+              ><button id="sync" class="primary"></button
+              ><button id="csv" class="primary" hidden></button>
+            </div>
+          </div>
+          <div id="metrics"></div>
+          <div id="desk">
+            <div class="card queue">
+              <div class="qtop">
+                <div class="flex">
+                  <h2>Shipments</h2>
+                  <span id="count" class="pill"></span>
+                  <div class="spacer"></div>
+                  <select id="sort" aria-label="Sort">
+                    <option value="priority">Priority first</option>
+                    <option value="updated">Recently active</option>
+                    <option value="created">Oldest first</option>
+                  </select>
+                </div>
+                <div class="search">
+                  <span id="glass"></span
+                  ><input
+                    id="q"
+                    placeholder="Search AWB, city or brand"
+                    aria-label="Search shipments"
+                  /><button id="filters" aria-label="Toggle filters"></button>
+                </div>
+                <div id="extra" hidden>
+                  <select id="reason" aria-label="Reason"></select
+                  ><select id="brand" aria-label="Brand"></select
+                  ><select id="lang" aria-label="Language"></select
+                  ><select id="state" aria-label="Status"></select
+                  ><button id="clear">Reset</button>
+                </div>
+                <div id="segments"></div>
+              </div>
+              <div class="scroll" id="list"></div>
+              <div class="pager">
+                <small id="range"></small>
+                <div class="spacer"></div>
+                <button id="prev" aria-label="Previous page"></button
+                ><button id="next" aria-label="Next page"></button>
+              </div>
+            </div>
+            <div id="detail" class="card"></div>
+          </div>
+          <div id="other" hidden></div>
+        </div>
+      </main>
+    </div>
+    <div id="entry" hidden>
+      <form id="login" class="card">
+        <div class="logo"></div>
+        <div class="eyebrow">DELLIVERY &nbsp; / &nbsp; OPERATIONS</div>
+        <h1>Welcome back</h1>
+        <p>Sign in to your recovery desk.</p>
+        <label for="token">Operations token</label
+        ><input
+          type="password"
+          id="token"
+          placeholder="Enter your private token"
+          required
+          autocomplete="current-password"
+        /><button class="primary">Open workspace →</button
+        ><small>Private access · Authorized team members only</small>
+      </form>
+    </div>
+    <section id="portal" hidden>
+      <header>
+        <div class="logo"></div>
+        <span>Delivery support</span>
+      </header>
+      <div id="chat" class="card">
+        <div id="who"></div>
+        <div id="history" class="scroll"></div>
+        <form id="compose">
+          <button
+            type="button"
+            id="mic"
+            title="Dictate a message"
+            aria-label="Dictate"
+          ></button
+          ><input
+            id="text"
+            placeholder="Write a message…"
+            aria-label="Your message"
+            required
+            maxlength="1200"
+          /><button id="send" class="primary" aria-label="Send"></button>
+        </form>
+        <small id="privacy"
+          >Reply STOP to opt out. Never share passwords or payment codes.</small
+        >
+      </div>
+    </section>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

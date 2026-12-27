@@ -1,0 +1,13 @@
+.env*
+*.db*
+*.key
+.venv
+__pycache__
+tests
+*.jsonl
+*.zip
+.git
+.github
+speech/
+
+pilot/

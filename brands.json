@@ -1,0 +1,9 @@
+{
+  "*": {
+    "languages": ["en", "hi", "hinglish", "ta"],
+    "actions": ["reattempt", "address_update", "rto", "prepaid"],
+    "tone": "neutral"
+  },
+  "boAt": { "tone": "friendly" },
+  "Plum": { "tone": "friendly" }
+}
