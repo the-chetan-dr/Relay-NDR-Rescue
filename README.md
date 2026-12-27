@@ -97,9 +97,6 @@ python sandbox_smoke.py http://127.0.0.1:8000
 
 The import adds the 2,000 events as Demo cases, discarding the original names, phone numbers and street addresses. The last command requires a running app, evaluator enabled and TMS_API_KEY. It creates a test NDR in that tenant and verifies one confirmed reattempt. The first two commands are offline. See [verification](docs/verification.md) for observed results and limitations.
 
-## Credits
-
-Independent Python implementation for the Dellivery challenge. The supplied client notes and TMS contract define its behaviour. [Telenow Courier Voice AI](https://github.com/TelenowAI/courier-voice-ai-app) informed the attempt-level deduplication design. [Telegraf](https://github.com/telegraf/telegraf) was supplied as a reference. Relay uses Telegram's HTTP Bot API directly. No upstream source trees, test data, credentials or third-party service accounts are bundled. Follow competition disclosure rules when submitting.
 
 ## Assets
 
